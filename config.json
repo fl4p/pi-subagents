@@ -5,5 +5,5 @@
   },
   "timeoutMs": 7200000,
   "checkpointBeforeDeadlineMs": 180000,
-  "globalConcurrencyLimit": 60
+  "globalConcurrencyLimit": 64
 }
